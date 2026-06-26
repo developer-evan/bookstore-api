@@ -19,7 +19,6 @@
         "tsConfigPath": "apps/books/tsconfig.app.json"
       }
     },
-   
     "bookstore-api-gateway": {
       "type": "application",
       "root": "apps/bookstore-api-gateway",
@@ -27,6 +26,15 @@
       "sourceRoot": "apps/bookstore-api-gateway/src",
       "compilerOptions": {
         "tsConfigPath": "apps/bookstore-api-gateway/tsconfig.app.json"
+      }
+    },
+    "contracts": {
+      "type": "library",
+      "root": "libs/contracts",
+      "entryFile": "index",
+      "sourceRoot": "libs/contracts/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/contracts/tsconfig.lib.json"
       }
     },
     "users": {
